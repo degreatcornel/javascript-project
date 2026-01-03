@@ -10,8 +10,8 @@
   --bg-primary: #FFFFFF; /* Page background */ 
   --bg-secondary: #F8F9FA; /* Card backgrounds */ 
   --bg-tertiary: #F1F3F5; /* Elevated surfaces */ 
-  --text-primary: #2C3E50; /* Main text */ 
-  --text-secondary: #7F8C8D; /* Secondary text */ 
+  --text-primary: #2D3748; /* Main text */ 
+  --text-secondary: #718096; /* Secondary text */ 
   --text-light: #95A5A6; /* Subtle text */ 
   --dark: #2C3E50; /* Dark text */ 
   --dark-light: #34495E; /* Slightly lighter dark */ 
@@ -44,7 +44,6 @@ body {
   background: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.5;
-  margin-top: 80px;
 }
 
 /* =========================
@@ -65,12 +64,12 @@ body {
 
 /* Stat Cards */
 .stat-card {
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.055);
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 12px;
   padding: 22px 16px;
   text-align: center;
-  color: #ffffff;
+  color: var(--bg-primary);
 }
 
 /* Numbers */
