@@ -1,84 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>recipeHub</title>
-	<link rel="stylesheet" href="landingStyleSheet.css">
-	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-</head>
-<body>
-	<header class="site-header">
-		<div class="branding">
-			<span class="logo-mark" aria-hidden="true"></span>
-			<span class="logo-text"><span style="color:var(--primary)">Recipe</span><span style="color:var(--accent)">Hub</span></span>
-		</div>
-		<nav class="nav-links">
-			<a href="#" class="active">Home</a>
-			<a href="#">Features</a>
-			<a href="#">Recipes</a>
-			<a href="#">FAQ</a>
-		</nav>
-		<button class="btn-cta">View All Recipes</button>
-	</header>
 
-	<section class="hero">
-		<div class="hero-inner">
-			<div class="hero-content">
-				<h1>Discover <span class="highlight">Delicious</span> Recipes</h1>
-				<p>Join our community of food lovers. Share your favorite recipes and explore thousands of culinary creations from around the world.</p>
-				<div class="cta-group">
-					<button id="exploreRecipesBtn" class="btn-primary">Explore Recipes</button>
-					<button id="learnMoreBtn" class="btn-secondary">Learn More</button>
-				</div>
-			</div>
-			<div class="hero-visual">
-				<img src="images/1.png" alt="Delicious pancakes">
-			</div>
-		</div>
-	</section>
+  <link rel="stylesheet" href="landingStyleSheet.css">
+  
+<section class="featured-recipes" id="featured">
+  <h2>Featured Recipes</h2>
 
-	<section class="featured-recipes" id="featured">
-		<h2>Featured Recipes</h2>
+  <div class="carousel">
+    <button class="carousel-btn prev">‹</button>
 
-		<p class="subtitle">Check out some of our most popular recipes</p>
+    <div class="carousel-track-container">
+      <ul class="carousel-track">
+        <li class="carousel-slide">
+          <article class="recipe-card">
+            <img src="images/3.png" alt="Fluffy pancakes">
+            <h3>Fluffy Pancakes</h3>
+            <p>Light and airy pancakes the whole family will love.</p>
+          </article>
+        </li>
 
-		<div class="carousel">
-			<button class="carousel-btn prev">‹</button>
+        <li class="carousel-slide">
+          <article class="recipe-card">
+            <img src="images/1.png" alt="Berry parfait">
+            <h3>Berry Parfait</h3>
+            <p>Layered berries, yogurt, and granola—perfect for breakfast.</p>
+          </article>
+        </li>
 
-			<div class="carousel-track-container">
-				<ul class="carousel-track">
-					<li class="carousel-slide">
-						<article class="recipe-card">
-							<img src="images/3.png" alt="Fluffy pancakes">
-							<h3>Fluffy Pancakes</h3>
-							<p>Light and airy pancakes the whole family will love.</p>
-						</article>
-					</li>
+        <li class="carousel-slide">
+          <article class="recipe-card">
+            <img src="images/1.png" alt="Avocado toast">
+            <h3>Avocado Toast</h3>
+            <p>Simple, quick, and delicious—elevate your morning toast.</p>
+          </article>
+        </li>
+      </ul>
+    </div>
 
-					<li class="carousel-slide">
-						<article class="recipe-card">
-							<img src="images/1.png" alt="Berry parfait">
-							<h3>Berry Parfait</h3>
-							<p>Layered berries, yogurt, and granola—perfect for breakfast.</p>
-						</article>
-					</li>
+    <button class="carousel-btn next">›</button>
+  </div>
+</section>
 
-					<li class="carousel-slide">
-						<article class="recipe-card">
-							<img src="images/1.png" alt="Avocado toast">
-							<h3>Avocado Toast</h3>
-							<p>Simple, quick, and delicious—elevate your morning toast.</p>
-						</article>
-					</li>
-				</ul>
-			</div>
-
-			<button class="carousel-btn next">›</button>
-		</div>
-	</section>
-
-	<script src="static/js/featured-carousel.js"></script>
-
-</body>
-</html>
