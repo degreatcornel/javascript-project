@@ -1,7 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeHub - Discover Delicious Recipes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="static/css/landing.css">
+   <link rel="stylesheet" href="landingStyleSheet.css">
+</head>
+<body>
 
-  <link rel="stylesheet" href="landingStyleSheet.css">
-  
-<section class="featured-recipes" id="featured">
+<header>
+        <div class="header-container">
+            <div class="logo" onclick="showPage('home')">
+                <div class="logo-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="recipe">Recipe</span><span class="hub">Hub</span>
+                </div>
+            </div>
+			  <i class="fas fa-bars menu-toggle" id="menuToggle"></i>
+            <nav id="mainNav">
+                <a href="#home-page" class="active" data-page="home" onclick="showPage('home')">Home</a>
+                <a href="#features" data-page="features" onclick="showPage('features')">Features</a>
+                <a href="#" data-page="recipes">Recipes</a>
+                <a href="#" data-page="faq">FAQ</a>
+            </nav>
+            <button class="btn-primary" onclick="showPage('recipes')">View All Recipes</button>
+        </div>
+</header>
+ <div id="home-page" class="page">
+<section class="hero">
+    <div class="hero-container">
+        <div>
+            <h1>Discover <span>Delicious</span> Recipes</h1>
+            <p>Join a community of food lovers and explore thousands of recipes from around the world.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Explore Recipes</button>
+                <button class="btn-primary" style="background: transparent; color:#ff6b6b; border:2px solid #ff6b6b;">
+                    Learn More
+                </button>
+            </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800" alt="Cooking">
+    </div>
+</section>
+
+   <section class="featured-recipes" id="featured">
   <h2>Featured Recipes</h2>
 
   <div class="carousel">
@@ -38,4 +84,29 @@
     <button class="carousel-btn next">›</button>
   </div>
 </section>
+<script>
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
 
+    toggle.addEventListener('click', () => {
+        nav.classList.toggle('open');
+    });
+	 // Page Navigation
+        function showPage(pageName) {
+            
+            // Update active nav link
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-page') === pageName) {
+                    link.classList.add('active');
+                }
+            });
+
+           
+        }
+	
+</script>
+
+</body>
+</html>
