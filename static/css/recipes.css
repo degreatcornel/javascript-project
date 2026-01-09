@@ -23,86 +23,112 @@
    GLOBAL
    ========================= */
 * {
-    margin: 0px;
-    padding: 10px;
+    font-family: var(--font-primary);
     box-sizing: border-box;
 }
 
 body {
-    font-family: var(--font-primary);
-    background-color: var(--bg-primary);
+    background: var(--bg-primary);
     color: var(--text-primary);
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    
 }
+
 
 /* =========================
    SEARCH SECTION
    ========================= */
-#search {
-    font-size: 15px;
-    padding: 10px 15px;
-    width: 100%;
-    margin-top: 80px;
-    text-align: left;
-    border: 1px solid var(--text-light);
-    border-radius: 8px;
-    outline: none;
-    transition: border-color 0.3s;
-    max-width: 500px;
-    justify-content: center;
+.search-box{
+    width: 60%;
+    padding: 8px;
+    border-radius: 12px;
+    border: var(--primary-dark) 1px solid;
+    font-size: 16px;
+    margin: 0 auto 20px;
+    display: block;
+ }
 
-}
-#search:focus {
+.search-box:focus{
+    outline: none;
     border-color: var(--primary);
-    outline: none;
     box-shadow: 0 0 0 5px rgba(var(--primary-light), 0.3);
-
-}
+ } 
 
 /* =========================
    FILTER BUTTONS
    ========================= */
-.filters {
+ .filter-section{
+    margin-bottom: 0.5rem;
+    text-align: center;
+ }
+
+.category-filters{
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 10px;
-    margin-top: 20px;
-}
-.filter-btn {
-    padding: 8px 16px;
-    background-color: var(--bg-secondary);
-    border: 1px solid var(--text-light);
-    border-radius: 20px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    font-size: 14px;
-    color: var(--text-primary);
-    font-weight: 500;
+    gap: 0.75rem;
 
 }
-.filter-btn:hover {
-    background-color: var(--primary-light);
-}
-.filter-btn.active {
-    background-color: var(--primary);
-    color: white;
-    border: none;
-    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.2);
-}
-/* =========================
-   SORT
-   ========================= */
-   #sort {
-    margin-top: 50px;
-    text-align: right;
-    font-size: 14px;
-    color: var(--text-secondary);
+.filter-btn{
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--bg-tertiary);
+    padding: 10px 14px;
+    border-radius: 12px;
     cursor: pointer;
-    border-radius: 20px;
-    padding: 6px 12px;
-    border: 1px solid var(--text-light);
-    background: var(--bg-secondary);
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    font-weight: 500;
-    
-    }
+    font-size: 14px;
+    transition: background 0.3s;
+}
+.filter-btn.active{
+    background: var(--primary-dark); 
+    color: var(--bg-primary);   
+}
+.filter-btn:hover {
+    border: var(--primary-dark) 1px solid;
+}
+
+.sort-section{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label{
+    margin-right: 10px;
+    font-weight: 14px;
+}
+
+select{
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid var(--bg-tertiary);
+    font-size: 12px;
+    font-weight: bold;
+    outline: none;
+}
+
+.recipe-card{
+    cursor: pointer;
+    width: 100%;
+}
+
+.recipe-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease; /* 👈 smooth zoom */
+}
+
+.image-wrapper {
+    overflow: hidden; /* 👈 hide overflow */
+    border-radius: 12px;
+    height: 180px;
+    width: 100%;
+}
+
+.recipe-card:hover .recipe-image {
+    transform: scale(1.08);
+    filter: brightness(1.05);
+}
