@@ -16,6 +16,9 @@
     --error: #E74C3C; /* Error messages */
     --warning: #F39C12; /* Warning messages */
     --info: #3498DB; /* Info messages */
+    --primary-rgb: 255, 107, 107;
+    --secondary-rgb: 78, 205, 196;
+    --warning-rgb: 243, 156, 18;
     --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
@@ -30,10 +33,7 @@
 body {
     background: var(--bg-primary);
     color: var(--text-primary);
-    padding: 60px 20px;
-    max-width: 1000px;
-    margin: 0 auto;
-    
+    padding: 60px 20px;   
 }
 
 
@@ -118,11 +118,11 @@ select{
     height: 150px;
     object-fit: cover;
     display: block;
-    transition: transform 0.3s ease; /* 👈 smooth zoom */
+    transition: transform 0.3s ease; /* smooth zoom */
 }
 
 .image-wrapper {
-    overflow: hidden; /* 👈 hide overflow */
+    overflow: hidden; /* hide overflow */
     border-radius: 12px;
     height: 180px;
     width: 100%;
@@ -131,4 +131,72 @@ select{
 .recipe-card:hover .recipe-image {
     transform: scale(1.08);
     filter: brightness(1.05);
+}
+
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.recipe-title{
+    font-size: 1rem;
+    font-weight: 600;
+    color:var(--text-primary);
+}
+
+.category-badge{
+    background: linear-gradient(
+        135deg,
+        rgba(var(--primary-rgb), 0.25),
+        rgba(var(--secondary-rgb), 0.25)
+        );
+    color: var(--primary-dark);
+    padding: 4px 10px;
+    border-radius: 800px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.difficulty-label{
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.difficulty-label.easy{
+  background: rgba(var(--secondary-rgb), 0.25);
+  color: var(--secondary-dark);
+}
+
+.difficulty-label.medium{
+  background: rgba(var(--warning-rgb), 0.25);
+  color: var(--warning);
+}
+
+.card-footer{
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.meta{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.meta i{
+    color: var(--dark-light);
+    font-size: 14px;
 }

@@ -5,9 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RecipePage</title>
     <link rel="stylesheet" href="static/css/recipes.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body>
+  <div class="max-w-5xl mx-auto mt-8">
     <!-- SEARCH -->
     <section class="search-section">
       <input
@@ -47,9 +54,9 @@
     <!-- LOADING
     <div id="loading" class="loading hidden">Loading recipes...</div> -->
 
-    <div id="max-w-6xl mx-auto mt-8">
+    
       <div id="recipes-list" class="grid grid-cols-2 sm:grid-cols-3 gap-4"></div>
-    </div>
+  </div>
 
 
     <script src="static/js/recipes.js"></script>

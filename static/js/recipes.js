@@ -8,7 +8,7 @@ const renderRecipes = (recipes) => {
     const card = document.createElement("div");
 
     card.className =
-      "recipe-card bg-white rounded-xl shadow-md hover:shadow-lg transition p-3 text-center";
+      "recipe-card bg-white rounded-xl shadow-md hover:shadow-lg transition p-3";
 
     card.innerHTML = `
     <div class="image-wrapper">
@@ -19,13 +19,21 @@ const renderRecipes = (recipes) => {
         />
     </div>
 
-    <h3 class="recipe-title text-lg font-semibold mt-3 mb-2">
-        ${recipe.name}
-    </h3>
+    <div class="card-header">
+        <h3 class="recipe-title">${recipe.name} </h3>
+        <span class="category-badge">${recipe.category} </span>
+    </div>
 
-    <p class="text-sm text-gray-500 capitalize">
-        ${recipe.category}
-    </p>
+    <span class="difficulty-label ${recipe.difficulty}">${recipe.difficulty} </span>
+
+    <div class="card-footer">
+        <div class="meta">
+            <i class="fa-duotone fa-solid fa-stopwatch"></i> ${recipe.prepTime} mins
+        </div>
+        <div class="meta">
+            <i class="fa-solid fa-utensils"></i> ${recipe.servings} servings
+        </div>
+    </div>
     `;
 
     recipeListContainer.appendChild(card);
