@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function(){
   // Fetch featured recipes (fallback to existing DOM slides on failure)
   async function loadFeatured(){
     try{
-      const res = await fetch('http://localhost:3002/recipes?_limit=5');
+      const res = await fetch('http://localhost:3002/recipes?_limit=10');
       if(!res.ok) throw new Error('Fetch failed');
       const items = await res.json();
       if(items && items.length){
@@ -44,7 +44,9 @@ document.addEventListener('DOMContentLoaded', function(){
       article.className = 'recipe-card';
 
       const img = document.createElement('img');
-      img.src = item.imageUrl || 'images/placeholder.png';
+      img.loading = 'lazy';
+      img.src = item.imageUrl || 'images/placeholder.svg';
+      img.onerror = () => { img.onerror = null; img.src = 'images/placeholder.svg'; };
       img.alt = item.name || 'Recipe image';
 
       const h3 = document.createElement('h3');
@@ -84,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
   function moveToSlide(index){
     if(slides.length === 0) return;
-    const slideWidth = slides[0].getBoundingClientRect().width + parseInt(getComputedStyle(track).gap || 24);
+    const slideWidth = slides[0].getBoundingClientRect().width;
     // wrap-around
     currentIndex = (index + slides.length) % slides.length;
     track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
