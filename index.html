@@ -6,7 +6,7 @@
     <title>RecipeHub - Discover Delicious Recipes</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 	<link rel="stylesheet" href="static/css/landing.css">
-   <link rel="stylesheet" href="landingStyleSheet.css">
+    
 </head>
 <body>
 
@@ -47,44 +47,277 @@
     </div>
 </section>
 
-   <section class="featured-recipes" id="featured">
-  <h2>Featured Recipes</h2>
+ <section class="features" id="features">
+       <div class="features-container">
+        <div class="section-title">
+            <h2>Why Choose RecipeHub?</h2>
+            <p>Everything you need to discover, share, and enjoy great food</p>
+        </div>
 
-  <div class="carousel">
-    <button class="carousel-btn prev">‹</button>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon green"><i class="fas fa-book-open"></i></div>
+                <h3>Browse Recipes</h3>
+                <p>Explore recipes from different cuisines and categories.</p>
+            </div>
 
-    <div class="carousel-track-container">
-      <ul class="carousel-track">
-        <li class="carousel-slide">
-          <article class="recipe-card">
-            <img src="images/3.png" alt="Fluffy pancakes">
-            <h3>Fluffy Pancakes</h3>
-            <p>Light and airy pancakes the whole family will love.</p>
-          </article>
-        </li>
+            <div class="feature-card">
+                <div class="feature-icon blue"><i class="fas fa-search"></i></div>
+                <h3>Smart Search</h3>
+                <p>Quickly find what you want with powerful filters.</p>
+            </div>
 
-        <li class="carousel-slide">
-          <article class="recipe-card">
-            <img src="images/1.png" alt="Berry parfait">
-            <h3>Berry Parfait</h3>
-            <p>Layered berries, yogurt, and granola—perfect for breakfast.</p>
-          </article>
-        </li>
+            <div class="feature-card">
+                <div class="feature-icon orange"><i class="fas fa-pen"></i></div>
+                <h3>Share Recipes</h3>
+                <p>Upload your own recipes and inspire others.</p>
+            </div>
 
-        <li class="carousel-slide">
-          <article class="recipe-card">
-            <img src="images/1.png" alt="Avocado toast">
-            <h3>Avocado Toast</h3>
-            <p>Simple, quick, and delicious—elevate your morning toast.</p>
-          </article>
-        </li>
-      </ul>
+            <div class="feature-card">
+                <div class="feature-icon purple"><i class="fas fa-comments"></i></div>
+                <h3>Community</h3>
+                <p>Connect with people who love cooking as much as you do.</p>
+            </div>
+        </div>
     </div>
-
-    <button class="carousel-btn next">›</button>
-  </div>
 </section>
+
+ <!-- Carousel Section -->
+        <section class="carousel-section">
+            <div class="carousel-container">
+                <div class="section-title">
+                    <h2>Featured Recipes</h2>
+                    <p>Check out some of our most popular recipes</p>
+                </div>
+                <div class="carousel-wrapper">
+                    <div class="carousel-slide active">
+                        <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=500" alt="Greek Salad">
+                        <div class="carousel-overlay">
+                            <h3>Greek Salad</h3>
+                            <div class="carousel-meta">
+                                <span><i class="fas fa-tag"></i> Salad</span>
+                                <span><i class="fas fa-clock"></i> 20 min</span>
+                                <span><i class="fas fa-users"></i> 4 servings</span>
+                            </div>
+                            <p>1. Chop tomatoes, cucumber, onion and bell pepper into chunks</p>
+                            <div class="carousel-dots">
+                                <span class="dot active" onclick="showSlide(0)"></span>
+                                <span class="dot" onclick="showSlide(1)"></span>
+                                <span class="dot" onclick="showSlide(2)"></span>
+                                <span class="dot" onclick="showSlide(3)"></span>
+                                <span class="dot" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=500" alt="Pasta Carbonara">
+                        <div class="carousel-overlay">
+                            <h3>Pasta Carbonara</h3>
+                            <div class="carousel-meta">
+                                <span><i class="fas fa-tag"></i> Dinner</span>
+                                <span><i class="fas fa-clock"></i> 25 min</span>
+                                <span><i class="fas fa-users"></i> 4 servings</span>
+                            </div>
+                            <p>1. Cook pasta according to package instructions</p>
+                            <div class="carousel-dots">
+                                <span class="dot" onclick="showSlide(0)"></span>
+                                <span class="dot active" onclick="showSlide(1)"></span>
+                                <span class="dot" onclick="showSlide(2)"></span>
+                                <span class="dot" onclick="showSlide(3)"></span>
+                                <span class="dot" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=500" alt="Avocado Toast">
+                        <div class="carousel-overlay">
+                            <h3>Avocado Toast</h3>
+                            <div class="carousel-meta">
+                                <span><i class="fas fa-tag"></i> Breakfast</span>
+                                <span><i class="fas fa-clock"></i> 10 min</span>
+                                <span><i class="fas fa-users"></i> 2 servings</span>
+                            </div>
+                            <p>1. Toast bread until golden brown</p>
+                            <div class="carousel-dots">
+                                <span class="dot" onclick="showSlide(0)"></span>
+                                <span class="dot" onclick="showSlide(1)"></span>
+                                <span class="dot active" onclick="showSlide(2)"></span>
+                                <span class="dot" onclick="showSlide(3)"></span>
+                                <span class="dot" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500" alt="Berry Smoothie Bowl">
+                        <div class="carousel-overlay">
+                            <h3>Berry Smoothie Bowl</h3>
+                            <div class="carousel-meta">
+                                <span><i class="fas fa-tag"></i> Breakfast</span>
+                                <span><i class="fas fa-clock"></i> 15 min</span>
+                                <span><i class="fas fa-users"></i> 2 servings</span>
+                            </div>
+                            <p>1. Blend frozen berries with banana</p>
+                            <div class="carousel-dots">
+                                <span class="dot" onclick="showSlide(0)"></span>
+                                <span class="dot" onclick="showSlide(1)"></span>
+                                <span class="dot" onclick="showSlide(2)"></span>
+                                <span class="dot active" onclick="showSlide(3)"></span>
+                                <span class="dot" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500" alt="Grilled Salmon">
+                        <div class="carousel-overlay">
+                            <h3>Grilled Salmon</h3>
+                            <div class="carousel-meta">
+                                <span><i class="fas fa-tag"></i> Dinner</span>
+                                <span><i class="fas fa-clock"></i> 30 min</span>
+                                <span><i class="fas fa-users"></i> 4 servings</span>
+                            </div>
+                            <p>1. Season salmon with herbs and spices</p>
+                            <div class="carousel-dots">
+                                <span class="dot" onclick="showSlide(0)"></span>
+                                <span class="dot" onclick="showSlide(1)"></span>
+                                <span class="dot" onclick="showSlide(2)"></span>
+                                <span class="dot" onclick="showSlide(3)"></span>
+                                <span class="dot active" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
 <script>
+
+// Recipe Data
+        const recipes = [
+            {
+                id: 1,
+                title: "Greek Salad",
+                category: "Salad",
+                prepTime: "20 min",
+                servings: 4,
+                image: "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=500",
+                description: "A refreshing Mediterranean classic with crisp vegetables and tangy feta"
+            },
+            {
+                id: 2,
+                title: "Pasta Carbonara",
+                category: "Dinner",
+                prepTime: "25 min",
+                servings: 4,
+                image: "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=500",
+                description: "Creamy Italian pasta with crispy bacon and rich egg sauce"
+            },
+            {
+                id: 3,
+                title: "Avocado Toast",
+                category: "Breakfast",
+                prepTime: "10 min",
+                servings: 2,
+                image: "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=500",
+                description: "Healthy breakfast favorite with creamy avocado and perfectly poached eggs"
+            },
+            {
+                id: 4,
+                title: "Berry Smoothie Bowl",
+                category: "Breakfast",
+                prepTime: "15 min",
+                servings: 2,
+                image: "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500",
+                description: "Nutritious and colorful smoothie bowl packed with antioxidants"
+            },
+            {
+                id: 5,
+                title: "Grilled Salmon",
+                category: "Dinner",
+                prepTime: "30 min",
+                servings: 4,
+                image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500",
+                description: "Perfectly grilled salmon with a crispy exterior and tender, flaky interior"
+            },
+            {
+                id: 6,
+                title: "Pancakes",
+                category: "Breakfast",
+                prepTime: "20 min",
+                servings: 4,
+                image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500",
+                description: "Fluffy buttermilk pancakes perfect for weekend breakfast"
+            },
+            {
+                id: 7,
+                title: "Tacos",
+                category: "Lunch",
+                prepTime: "25 min",
+                servings: 6,
+                image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500",
+                description: "Classic Mexican tacos with seasoned beef and fresh toppings"
+            },
+            {
+                id: 8,
+                title: "Chocolate Cake",
+                category: "Desserts",
+                prepTime: "60 min",
+                servings: 8,
+                image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=500",
+                description: "Rich and moist chocolate cake with decadent ganache frosting"
+            },
+            {
+                id: 9,
+                title: "Caesar Salad",
+                category: "Lunch",
+                prepTime: "15 min",
+                servings: 4,
+                image: "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=500",
+                description: "Crispy romaine with creamy Caesar dressing and crunchy croutons"
+            }
+        ];
+
+        let currentSlide = 0;
+        let selectedCategory = 'All';
+        let searchTerm = '';
+		
+		// Carousel Functions
+        function showSlide(index) {
+            const slides = document.querySelectorAll('.carousel-slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            currentSlide = index;
+            slides[currentSlide].classList.add('active');
+            slides[currentSlide].querySelectorAll('.dot')[currentSlide].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            const slides = document.querySelectorAll('.carousel-slide');
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Auto-advance carousel
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+
+		
+		
+	// Menu Tuggle
     const toggle = document.getElementById('menuToggle');
     const nav = document.getElementById('mainNav');
 
