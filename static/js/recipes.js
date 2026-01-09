@@ -1,6 +1,14 @@
 const API_URL = "http://localhost:3002";
 const recipeListContainer = document.getElementById("recipes-list");
+const searchInput = document.getElementById("searchInput");
+const loadingElement = document.querySelector(".loading");
+const notFoundRecipe = document.querySelector(".notFound");
+const filterButton = document.querySelectorAll(".filter-btn");
+const sortDown = document.querySelector("#sortBy");
 
+let allRecipes = [];
+
+//function to create html for recipes
 const renderRecipes = (recipes) => {
   recipeListContainer.innerHTML = "";
 
@@ -40,14 +48,121 @@ const renderRecipes = (recipes) => {
   });
 };
 
+//function to fetch and render recipes
 const fetchAndRenderRecipes = async () => {
   try {
+    showLoading(); // Show loading indicator before fetching data
     const res = await fetch(`${API_URL}/recipes`);
     const recipes = await res.json();
-    renderRecipes(recipes);
+
+    allRecipes = recipes;
+    renderRecipes(allRecipes); //render all recipes if fetch is successful
   } catch (err) {
     console.error("Failed to load recipes", err);
+  } finally {
+    hideLoading(); // Hide loading indicator after data is fetched or on error
+  }
+  
+};
+
+//search function on its own
+const handleSearch = () => {
+  const query = searchInput.value.toLowerCase();
+    const filteredRecipes = allRecipes.filter(recipe =>
+        recipe.name.toLowerCase().includes(query)
+    );
+
+    // Show or hide the "not found" message based on search results
+    if (filteredRecipes.length === 0) {
+        recipeListContainer.classList.add("hidden");
+        notFoundRecipe.classList.remove("hidden");
+    } else {
+        recipeListContainer.classList.remove("hidden");
+        notFoundRecipe.classList.add("hidden");
+        renderRecipes(filteredRecipes);
+    }
+    
+};
+
+//loading function
+const showLoading = () => {
+  loadingElement.classList.add("active");
+};
+
+const hideLoading = () => {
+  loadingElement.classList.remove("active");
+};
+
+const filterByCategory = (category) => {
+  let filteredRecipes;
+
+  if (category.toLowerCase() === "all") {
+    // Show all recipes
+    filteredRecipes = allRecipes;
+  } else {
+    // Filter recipes dynamically based on category
+    filteredRecipes = allRecipes.filter(
+      recipe => recipe.category.toLowerCase() === category.toLowerCase()
+    );
+  }
+
+  // Show "No Recipes Found" if nothing matches
+  if (filteredRecipes.length === 0) {
+    recipeListContainer.classList.add("hidden");
+    notFoundRecipe.classList.remove("hidden");
+  } else {
+    recipeListContainer.classList.remove("hidden");
+    notFoundRecipe.classList.add("hidden");
+    renderRecipes(filteredRecipes);
   }
 };
+
+
+//event listener for the filter dropdown
+filterButton.forEach(button => {
+    button.addEventListener("click", () => {
+
+        //remove active class from all buttons
+        filterButton.forEach(btn => btn.classList.remove("active"));
+
+        //add active class to clicked button
+        button.classList.add("active");
+
+        //filter recipes based on selected category
+        filterByCategory(button.dataset.category); //dataset is builtin in javascript to access data attributes
+
+    });
+});
+
+//sort function for the recipes
+const sortRecipes = (criteria) => {
+    let sortedRecipes = [...allRecipes]; //create a copy of allRecipes to avoid mutating the original array
+
+    sortedRecipes.sort((a, b) => {
+        switch (criteria) {
+            case "date-newest":
+                return new Date(b.createdAt) - new Date(a.createdAt);
+            case "date-oldest":
+                return new Date(a.createdAt) - new Date(b.createdAt);
+            case "name-az":
+                return a.name.localeCompare(b.name);
+            case "name-za":
+                return b.name.localeCompare(a.name);
+            default:
+                return 0;
+        }
+    });
+
+    renderRecipes(sortedRecipes);
+};
+
+//event listener for sort dropdown
+sortDown.addEventListener("change", () => {
+    sortRecipes(sortDown.value);
+});
+
+
+//event listener for search input
+searchInput.addEventListener("input", handleSearch);
 
 window.addEventListener("DOMContentLoaded", fetchAndRenderRecipes);

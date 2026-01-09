@@ -51,8 +51,18 @@
       </select>
     </section>
 
-    <!-- LOADING
-    <div id="loading" class="loading hidden">Loading recipes...</div> -->
+    <!-- LOADING -->
+    <div class="loading active">
+      <i class="fas fa-spinner fa-spin fa-3x"></i>
+    </div>
+
+    <!-- NO RECIPES FOUND -->
+    <div class="notFound hidden">
+      <i class="fa-solid fa-utensils"></i>
+      <h2>No Recipes Found</h2>
+      <p>Be the first to add a recipe to our collection!</p>
+      <button class="recipeButton">Add Your First Recipe</button>
+    </div>
 
     
       <div id="recipes-list" class="grid grid-cols-2 sm:grid-cols-3 gap-4"></div>

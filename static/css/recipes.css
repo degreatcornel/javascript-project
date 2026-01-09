@@ -200,3 +200,53 @@ select{
     color: var(--dark-light);
     font-size: 14px;
 }
+
+.loading {
+  position: fixed; /* overlay on top */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  display: none; /* hidden by default */
+  color: var(--dark-light);
+}
+
+.loading.active {
+  display: block; /* show spinner */
+}
+
+.notFound {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.notFound i {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.notFound h2 {
+  font-weight: bolder;
+  color: var(--dark);
+  font-size: 30px;
+}
+
+.notFound p {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.recipeButton {
+    background: var(--primary);
+    color: var(--bg-primary);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 600;
+    transition: background 0.3s;
+    margin-top: 20px;
+}
