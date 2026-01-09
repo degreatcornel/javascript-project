@@ -1,4 +1,6 @@
 const API_URL = "http://localhost:3002";
+
+// Select DOM elements
 const recipeListContainer = document.getElementById("recipes-list");
 const searchInput = document.getElementById("searchInput");
 const loadingElement = document.querySelector(".loading");
@@ -6,6 +8,7 @@ const notFoundRecipe = document.querySelector(".notFound");
 const filterButton = document.querySelectorAll(".filter-btn");
 const sortDown = document.querySelector("#sortBy");
 
+// Variable to store all recipes
 let allRecipes = [];
 
 //function to create html for recipes
@@ -65,7 +68,7 @@ const fetchAndRenderRecipes = async () => {
   
 };
 
-//search function on its own
+//search function for the recipes
 const handleSearch = () => {
   const query = searchInput.value.toLowerCase();
     const filteredRecipes = allRecipes.filter(recipe =>
@@ -84,15 +87,27 @@ const handleSearch = () => {
     
 };
 
-//loading function
+// Clear input only when Enter is pressed
+searchInput.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    searchInput.value = ""; // clear input
+  }
+});
+
+// event listener for search input
+searchInput.addEventListener("input", handleSearch);
+
+//loading function when fetching data
 const showLoading = () => {
   loadingElement.classList.add("active");
 };
 
+//hide loading function after data is fetched
 const hideLoading = () => {
   loadingElement.classList.remove("active");
 };
 
+//filter function for the recipes
 const filterByCategory = (category) => {
   let filteredRecipes;
 
@@ -138,10 +153,11 @@ filterButton.forEach(button => {
 const sortRecipes = (criteria) => {
     let sortedRecipes = [...allRecipes]; //create a copy of allRecipes to avoid mutating the original array
 
+    //sort based on criteria using switch case
     sortedRecipes.sort((a, b) => {
         switch (criteria) {
             case "date-newest":
-                return new Date(b.createdAt) - new Date(a.createdAt);
+                return new Date(b.createdAt) - new Date(a.createdAt); //sort by newest date
             case "date-oldest":
                 return new Date(a.createdAt) - new Date(b.createdAt);
             case "name-az":
@@ -153,8 +169,8 @@ const sortRecipes = (criteria) => {
         }
     });
 
-    renderRecipes(sortedRecipes);
-};
+    renderRecipes(sortedRecipes); //render sorted recipes
+}; 
 
 //event listener for sort dropdown
 sortDown.addEventListener("change", () => {
@@ -164,5 +180,5 @@ sortDown.addEventListener("change", () => {
 
 //event listener for search input
 searchInput.addEventListener("input", handleSearch);
-
+// Initial fetch and render of recipes on page load
 window.addEventListener("DOMContentLoaded", fetchAndRenderRecipes);
