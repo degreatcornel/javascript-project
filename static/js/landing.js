@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
 async function loadHeroImage() {
     try {
         // Fetch the first recipe (id: 1) from API
-        const response = await fetch(`${API_URL}/recipes/1`);
+        const response = await fetch(`${API_URL}/recipes/4`);
         const recipe = await response.json();
 
         // Update hero image
