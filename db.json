@@ -1,7 +1,7 @@
 {
   "recipes": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Classic Pancakes",
       "category": "breakfast",
       "prepTime": 20,
@@ -13,7 +13,7 @@
       "createdAt": "2024-12-20T10:00:00Z"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Avocado Toast",
       "category": "breakfast",
       "prepTime": 10,
@@ -25,7 +25,7 @@
       "createdAt": "2024-12-18T08:30:00Z"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Caesar Salad",
       "category": "salad",
       "prepTime": 15,
@@ -37,7 +37,7 @@
       "createdAt": "2024-12-15T12:00:00Z"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Spaghetti Carbonara",
       "category": "dinner",
       "prepTime": 30,
@@ -49,7 +49,7 @@
       "createdAt": "2024-12-10T19:45:00Z"
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Chocolate Chip Cookies",
       "category": "dessert",
       "prepTime": 25,
@@ -61,7 +61,7 @@
       "createdAt": "2024-12-05T14:20:00Z"
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Chicken Stir Fry",
       "category": "dinner",
       "prepTime": 25,
@@ -73,7 +73,7 @@
       "createdAt": "2024-12-01T17:30:00Z"
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "Smoothie Bowl",
       "category": "breakfast",
       "prepTime": 10,
@@ -85,7 +85,7 @@
       "createdAt": "2024-11-28T09:15:00Z"
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "Guacamole",
       "category": "appetizer",
       "prepTime": 15,
@@ -97,7 +97,7 @@
       "createdAt": "2024-11-25T16:45:00Z"
     },
     {
-      "id": 9,
+      "id": "9",
       "name": "Lemonade",
       "category": "beverage",
       "prepTime": 10,
@@ -109,7 +109,7 @@
       "createdAt": "2024-11-20T13:00:00Z"
     },
     {
-      "id": 10,
+      "id": "10",
       "name": "Greek Salad",
       "category": "salad",
       "prepTime": 20,
@@ -119,32 +119,44 @@
       "instructions": "1. Chop tomatoes, cucumber, onion and bell pepper into chunks\n2. Cut feta cheese into cubes\n3. Combine all vegetables, feta and olives in a bowl\n4. Drizzle with olive oil, sprinkle with oregano, salt and pepper\n5. Toss gently and serve",
       "imageUrl": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500",
       "createdAt": "2024-11-18T11:30:00Z"
+    },
+    {
+      "id": "6bb2",
+      "name": "Noodles",
+      "category": "lunch",
+      "difficulty": "easy",
+      "prepTime": 3,
+      "servings": 2,
+      "ingredients": "1 pack noodles (any type you like)\n1 tbsp oil\n1/2 cup sliced onion\n1/2 cup bell pepper, sliced\n1/2 cup carrots, sliced\n1 cup shredded cabbage\nSalt & pepper to taste\n",
+      "instructions": "Cook noodles according to package instructions\nHeat oil in a large pan and sauté garlic and onion until fragrant.\nAdd bell pepper, carrots, and cabbage; cook until vegetables are tender.\nMix soy sauce, oyster sauce (if using), sugar, salt, and pepper.\nToss the cooked noodles with the vegetables and sauce until evenly coated.\nServe hot — garnish with spring onions or sesame seeds if you like.\n\n\n",
+      "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&…",
+      "createdAt": "2026-01-10T11:44:59.857Z"
     }
   ],
   "comments": [
     {
-      "id": 1,
+      "id": "1",
       "recipeId": 1,
       "author": "John Doe",
       "text": "Amazing recipe! My family loved it.",
       "createdAt": "2024-12-21T14:30:00Z"
     },
     {
-      "id": 2,
+      "id": "2",
       "recipeId": 1,
       "author": "Sarah Miller",
       "text": "Perfect Sunday breakfast! Added blueberries to the batter.",
       "createdAt": "2024-12-22T09:15:00Z"
     },
     {
-      "id": 3,
+      "id": "3",
       "recipeId": 4,
       "author": "Chef Marco",
       "text": "Authentic Italian recipe! Just like my grandmother used to make.",
       "createdAt": "2024-12-11T20:30:00Z"
     },
     {
-      "id": 4,
+      "id": "4",
       "recipeId": 5,
       "author": "BakerTom",
       "text": "Best chocolate chip cookies ever! Crispy edges and chewy center.",
@@ -153,12 +165,12 @@
   ],
   "newsletter": [
     {
-      "id": 1,
+      "id": "1",
       "email": "user@example.com",
       "subscribedAt": "2024-12-22T08:00:00Z"
     },
     {
-      "id": 2,
+      "id": "2",
       "email": "foodlover@gmail.com",
       "subscribedAt": "2024-12-23T10:30:00Z"
     }
