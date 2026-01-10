@@ -3,28 +3,135 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>RecipeHub - All Recipes</title>
     <link rel="stylesheet" href="static/css/recipes.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body>
-    <input type="text" id="search" placeholder="Search recipes by name..." />
-    <div class="filters">
-      <button class="filter-btn active" data-category="All">All</button>
-      <button class="filter-btn" data-category="Breakfast">Breakfast</button>
-      <button class="filter-btn" data-category="Lunch">Lunch</button>
-      <button class="filter-btn" data-category="Dinner">Dinner</button>
-      <button class="filter-btn" data-category="Dessert">Dessert</button>
-      <button class="filter-btn" data-category="Snack">Snack</button>
-      <button class="filter-btn" data-category="Beverage">Beverage</button>
-      <button class="filter-btn" data-category="Appetizer">Appetizer</button>
-      <button class="filter-btn" data-category="Salad">Salad</button>
+  <div class="max-w-5xl mx-auto mt-8">
+    <!-- SEARCH -->
+    <section class="search-section">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-box"
+        placeholder="Search recipes by name..."
+      />
+    </section>
+
+    <!-- FILTERS -->
+    <section class="filter-section">
+      <div class="category-filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="breakfast">Breakfast</button>
+        <button class="filter-btn" data-category="lunch">Lunch</button>
+        <button class="filter-btn" data-category="dinner">Dinner</button>
+        <button class="filter-btn" data-category="dessert">Dessert</button>
+        <button class="filter-btn" data-category="snack">Snack</button>
+        <button class="filter-btn" data-category="beverage">Beverage</button>
+        <button class="filter-btn" data-category="appetizer">Appetizer</button>
+        <button class="filter-btn" data-category="salad">Salad</button>
+      </div>
+    </section>
+
+    <!-- SORT -->
+    <section class="sort-section">
+      <label for="sortBy">Sort by:</label>
+      <select id="sortBy">
+        <option value="date-newest">Newest First</option>
+        <option value="date-oldest">Oldest First</option>
+        <option value="name-az">Name A–Z</option>
+        <option value="name-za">Name Z–A</option>
+      </select>
+    </section>
+
+    <!-- LOADING -->
+    <div class="loading active">
+      <i class="fas fa-spinner fa-spin fa-3x"></i>
     </div>
-    <select id="Sort">
-      <option value="default">Sort By:</option>
-      <option value="name-az">Name (A-Z)</option>
-      <option value="name-za">Name (Z-A)</option>
-      <option value="date-newest">Newest First</option>
-      <option value="date-oldest">Oldest First</option>
-    </select>
-  </body>
+
+    <!-- NO RECIPES FOUND -->
+    <div class="notFound hidden">
+      <i class="fa-solid fa-utensils"></i>
+      <h2>No Recipes Found</h2>
+      <p>Be the first to add a recipe to our collection!</p>
+      <button class="recipeButton">Add Your First Recipe</button>
+    </div>
+
+    <!-- RECIPES LIST TO STORE CARDS -->
+      <div id="recipes-list" class="grid grid-cols-2 sm:grid-cols-3 gap-4"></div>
+      
+      <!-- ADD RECIPE MODAL -->
+      <div id="recipeModal"
+          class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50">
+
+        <div class="bg-white w-full max-w-2xl rounded-lg p-6 relative">
+          <h2 class="text-2xl font-bold mb-4">Add New Recipe</h2>
+
+          <form id="recipeForm" class="space-y-4">
+            <input id="name" placeholder="Recipe name" required class="w-full border p-2 rounded"/>
+
+            <select id="category" class="w-full border p-2 rounded">
+              <option>breakfast</option>
+              <option>lunch</option>
+              <option>dinner</option>
+              <option>dessert</option>
+              <option>snack</option>
+              <option>beverage</option>
+              <option>appetizer</option>
+              <option>salad</option>
+            </select>
+
+            <select id="difficulty" class="w-full border p-2 rounded">
+              <option>easy</option>
+              <option>medium</option>
+              <option>hard</option>
+            </select>
+
+            <div class="flex gap-4">
+              <input id="prepTime" type="number" placeholder="Prep Time" class="border p-2 rounded w-full"/>
+              <input id="servings" type="number" placeholder="Servings" class="border p-2 rounded w-full"/>
+            </div>
+
+            <textarea id="ingredients" placeholder="Ingredients (one per line)"
+                      class="w-full border p-2 rounded"></textarea>
+
+            <textarea id="instructions" placeholder="Instructions (one per line)"
+                      class="w-full border p-2 rounded"></textarea>
+
+            <input id="imageUrl" placeholder="Image URL"
+                  class="w-full border p-2 rounded"/>
+
+            <div class="flex justify-end gap-2">
+              <button type="button" id="cancelBtn"
+                      class="px-4 py-2 border rounded">
+                Cancel
+              </button>
+              <button type="submit"
+                      class="px-4 py-2 bg-red-500 text-white rounded">
+                Add Recipe
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- TOAST -->
+      <div id="toast"
+          class="fixed bottom-6 right-6 bg-green-600 text-white px-4 py-2 rounded hidden">
+        Recipe added successfully!
+      </div>
+  </div>
+
+
+    <script src="static/js/recipes.js"></script>
+    <script src="static/js/add-modal.js"></script>
+</body>
 </html>
+
