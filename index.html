@@ -22,12 +22,12 @@
             </div>
 			  <i class="fas fa-bars menu-toggle" id="menuToggle"></i>
             <nav id="mainNav">
-                <a href="#home-page" class="active" data-page="home" onclick="showPage('home')">Home</a>
+                <a href="index.html" class="active" data-page="home" onclick="showPage('home')">Home</a>
                 <a href="#features" data-page="features" onclick="showPage('features')">Features</a>
-                <a href="#" data-page="recipes">Recipes</a>
+                <a href="recipes.html" data-page="recipes">Recipes</a>
                 <a href="#" data-page="faq">FAQ</a>
             </nav>
-            <button class="btn-primary" onclick="showPage('recipes')">View All Recipes</button>
+            <a class="btn-primary" href="recipes.html" onclick="showPage('recipes')">View All Recipes</a>
         </div>
 </header>
  <div id="home-page" class="page">
@@ -122,167 +122,6 @@
     <button class="carousel-btn next">›</button>
   </div>
 </section>
-
- <!-- Carousel Section 
-        <section class="carousel-section">
-            <div class="carousel-container">
-                <div class="section-title">
-                    <h2>Featured Recipes</h2>
-                    <p>Check out some of our most popular recipes</p>
-                </div>
-                <div class="carousel-wrapper">
-                  
-				  Carousel slides will be dynamically loaded from API
-				  
-                </div>
-            </div>
-        </section>
-		-->
-		 <section class="stats-section">
-    <div class="stats-container">
-        <div class="stat-card">
-        <h2 class="stats-recipe"></h2>
-        <p>RECIPES</p>
-        </div>
-
-        <div class="stat-card">
-        <h2 class="stats-user"></h2>
-        <p>ACTIVE USERS</p>
-        </div>
-
-        <div class="stat-card">
-        <h2 class="stat-category"></h2>
-        <p>CATEGORIES</p>
-        </div>
-
-        <div class="stat-card">
-        <h2 class="stats-comments"></h2>
-        <p>COMMENTS</p>
-        </div>
-    </div>
-    </section>
-
-    <section class="faq-section">
-        <h2>Frequently Asked Questions</h2>
-        <p class="faq-subtitle">Everything you need to know about RecipeHub</p>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    How do I add my own recipe?
-                    <span class="icon"></span>
-                </button>
-                <div class="faq-answer">
-                    <p>
-                    Simply click on "View All Recipes", then click the "Add Recipe" button.
-                    Fill in all required information including recipe name, category,
-                    ingredients, and instructions. You can also add an image URL to make your recipe more appealing!
-                    </p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Can I search for specific recipes?
-                    <span class="icon"></span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes, of course use the smart search and filters to find recipes quickly. Do you have any specific recipe in mind? if so, just type it in the search bar and we'll show you all matching results! or better yet, use the filters to narrow down your search.</p>
-                </div>
-            </div>
-
-            <div class="faq-item active">
-                <button class="faq-question">
-                    How do I leave comments on recipes?
-                    <span class="icon"></span>
-                </button>
-                <div class="faq-answer">
-                    <p>You can comment directly on a recipe detail page. Are you right there? Feel free to share your thoughts! Our team is here to help you.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Can I delete recipes?
-                    <span class="icon"></span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes, you can delete your own recipes from the recipe detail page and as well make any changes to them. Also, you can edit your own recipes from the recipe detail page.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Is RecipeHub free to use?
-                    <span class="icon"></span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes, RecipeHub is completely free to use for all users and easy to navigate for our first time users.Give it a try!</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-	 <!-- Newsletter Section -->
-    <section class="newsletter">
-        <div class="newsletter-container">
-            <h2>Stay Updated</h2>
-            <p>Subscribe to our newsletter and get weekly recipe recommendations</p>
-            <form class="newsletter-form" onsubmit="return handleSubscribe(event)">
-                <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
-                <button type="submit" class="btn-primary">Subscribe</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <div class="footer-grid">
-                <div class="footer-section">
-                    <div class="logo" style="margin-bottom: 1rem;">
-                        <div class="logo-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
-                        <div class="logo-text">
-                            <span style="color: white;">RecipeHub</span>
-                        </div>
-                    </div>
-                    <p>Your go-to platform for discovering and sharing amazing recipes.</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#" onclick="showPage('recipes')">All Recipes</a></li>
-                        <li><a href="#" onclick="showPage('features')">Features</a></li>
-                        <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Categories</h3>
-                    <ul>
-                        <li><a href="#">Breakfast</a></li>
-                        <li><a href="#">Lunch</a></li>
-                        <li><a href="#">Dinner</a></li>
-                        <li><a href="#">Desserts</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Connect</h3>
-                    <ul>
-                        <li><a href="#">Facebook</a></li>
-                        <li><a href="#">Twitter</a></li>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Pinterest</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 RecipeHub. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
 
 <script src="static/js/featured-carousel.js" defer></script>
 <script src="static/js/landing.js"></script>

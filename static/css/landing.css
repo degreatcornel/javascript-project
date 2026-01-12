@@ -155,6 +155,10 @@ body {
             font-size: 1.5rem;
             cursor: pointer;
         }
+		
+		a{
+			text-decoration:none;
+		}
 
         /* Hero 
         .hero {
@@ -245,12 +249,26 @@ body {
             gap: 2rem;
         }
 
-        .feature-card {
-            text-align: center;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
-        }
+       .feature-card {
+			text-align: center;
+			padding: 2rem;
+			border-radius: 12px;
+			background: #fff;
+			border: 2px solid transparent;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+			transition: 
+				transform 0.3s ease,
+				box-shadow 0.3s ease,
+				border-color 0.3s ease;
+		}
+
+		.feature-card:hover {
+			border-color: #e63946; /* red border */
+			transform: scale(1.05); /* increase box size a bit */
+			box-shadow: 
+				0 12px 25px rgba(230, 57, 70, 0.25),
+				0 4px 8px rgba(0, 0, 0, 0.08);
+		}
 
         .feature-icon {
             width: 80px;
