@@ -49,15 +49,20 @@ document.addEventListener('DOMContentLoaded', function(){
       img.onerror = () => { img.onerror = null; img.src = 'images/placeholder.svg'; };
       img.alt = item.name || 'Recipe image';
 
+      const overlay = document.createElement('div');
+      overlay.className = 'overlay';
+
       const h3 = document.createElement('h3');
       h3.textContent = item.name || 'Untitled';
 
       const p = document.createElement('p');
-      p.textContent = item.instructions ? truncate(item.instructions.replace(/\n/g, ' '), 80) : (item.category || 'Recipe');
+      p.textContent = item.instructions ? truncate(item.instructions.replace(/\n/g, ' '), 120) : (item.category || 'Recipe');
+
+      overlay.appendChild(h3);
+      overlay.appendChild(p);
 
       article.appendChild(img);
-      article.appendChild(h3);
-      article.appendChild(p);
+      article.appendChild(overlay);
       li.appendChild(article);
       track.appendChild(li);
     });
