@@ -119,6 +119,18 @@
       "instructions": "1. Chop tomatoes, cucumber, onion and bell pepper into chunks\n2. Cut feta cheese into cubes\n3. Combine all vegetables, feta and olives in a bowl\n4. Drizzle with olive oil, sprinkle with oregano, salt and pepper\n5. Toss gently and serve",
       "imageUrl": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500",
       "createdAt": "2024-11-18T11:30:00Z"
+    },
+    {
+      "id": "6bb2",
+      "name": "Noodles",
+      "category": "lunch",
+      "difficulty": "easy",
+      "prepTime": 3,
+      "servings": 2,
+      "ingredients": "1 pack noodles (any type you like)\n1 tbsp oil\n1/2 cup sliced onion\n1/2 cup bell pepper, sliced\n1/2 cup carrots, sliced\n1 cup shredded cabbage\nSalt & pepper to taste\n",
+      "instructions": "Cook noodles according to package instructions\nHeat oil in a large pan and sauté garlic and onion until fragrant.\nAdd bell pepper, carrots, and cabbage; cook until vegetables are tender.\nMix soy sauce, oyster sauce (if using), sugar, salt, and pepper.\nToss the cooked noodles with the vegetables and sauce until evenly coated.\nServe hot — garnish with spring onions or sesame seeds if you like.\n\n\n",
+      "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&…",
+      "createdAt": "2026-01-10T11:44:59.857Z"
     }
   ],
   "comments": [
