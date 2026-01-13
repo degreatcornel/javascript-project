@@ -35,6 +35,8 @@
 body {
     background: var(--bg-tertiary);
     color: var(--text-primary);
+=    padding: 60px 20px;   
+
 }
 
 
