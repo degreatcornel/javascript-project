@@ -405,18 +405,6 @@ nav a.active {
   color: white;
 }
 
-/* =========================
-   FAQ
-========================= */
-.faq-section {
-  padding: 60px 20px;
-  max-width: 900px;
-  margin: auto;
-  text-align: center;
-}
-
-.faq-container { text-align: left; }
-
 
 /* =========================
    STATS SECTION
@@ -545,10 +533,6 @@ nav a.active {
 }
 
 
-  background: var(--bg-primary);
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
 /* Hover Effect */
 .faq-item:hover {
   box-shadow: 0 4px 12px rgba(255, 107, 107, 0.12); 
@@ -642,7 +626,7 @@ nav a.active {
 
 @media (max-width:480px) {
   .stats-container { grid-template-columns:1fr; }
-=======
+}
 @media (max-width: 900px) {
   .stats-container {
     grid-template-columns: repeat(2, 1fr);

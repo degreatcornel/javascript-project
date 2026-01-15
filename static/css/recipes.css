@@ -347,6 +347,14 @@ select{
   }
 }
 
+.page-recipes .header-container{
+    display: none;
+}
+
+.page-recipes footer{
+    display: none;
+}
+
 /* =========================
    TABLET
    ========================= */
