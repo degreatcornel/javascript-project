@@ -47,6 +47,10 @@ const renderRecipes = (recipes) => {
     </div>
     `;
 
+    card.addEventListener("click", () => {
+      window.location.href = `recipe-details.html?id=${recipe.id}`;
+    });
+
     recipeListContainer.appendChild(card);
   });
 };
