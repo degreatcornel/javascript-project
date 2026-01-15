@@ -266,3 +266,102 @@ select{
     transition: background 0.3s;
     margin-top: 20px;
 }
+
+/* =========================
+   MOBILE (phones)
+   ========================= */
+@media (max-width: 640px) {
+
+  body {
+    padding: 0 12px;
+  }
+
+  /* Search */
+  .search-box {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  /* Filters */
+  .category-filters {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  /* Sort */
+  .sort-section {
+    margin-bottom: 16px;
+  }
+
+  label {
+    font-size: 12px;
+  }
+
+  select {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  /* Recipe cards */
+  .recipe-cards {
+    padding: 10px;
+  }
+
+  .image-wrapper {
+    height: 160px;
+    border-radius: 10px;
+  }
+
+  .recipe-title {
+    font-size: 0.95rem;
+  }
+
+  .category-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .difficulty-label {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .card-footer {
+    gap: 12px;
+    font-size: 11px;
+  }
+
+  .meta i {
+    font-size: 13px;
+  }
+
+  /* Disable hover zoom on touch devices */
+  .recipe-cards:hover .recipe-image {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* =========================
+   TABLET
+   ========================= */
+@media (min-width: 641px) and (max-width: 1024px) {
+
+  .search-box {
+    width: 80%;
+  }
+
+  .image-wrapper {
+    height: 170px;
+  }
+
+  .recipe-title {
+    font-size: 1rem;
+  }
+}
+
