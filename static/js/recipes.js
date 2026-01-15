@@ -19,7 +19,7 @@ const renderRecipes = (recipes) => {
     const card = document.createElement("div");
 
     card.className =
-      "recipe-card bg-white rounded-xl shadow-md hover:shadow-lg transition p-3";
+      "recipe-cards bg-white rounded-xl shadow-md hover:shadow-lg transition p-3";
 
     card.innerHTML = `
     <div class="image-wrapper">

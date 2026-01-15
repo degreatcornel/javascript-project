@@ -52,7 +52,9 @@ body {
   line-height: 1.5;
 }
 
-a { text-decoration: none; }
+a { 
+text-decoration: none; 
+}
 
 /* =========================
    HEADER
@@ -96,6 +98,15 @@ header {
 .logo-text .recipe { color: #1f2937; }
 .logo-text .hub { color: var(--primary); }
 
+  .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+	
 nav {
   display: flex;
   gap: 2rem;
@@ -299,13 +310,33 @@ nav a.active {
   text-align: center;
   margin-bottom: 3rem;
 }
-
 .section-title h2 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  margin-bottom: 8px;
+  position: relative;
 }
 
-.section-title p { color: #6b7280; }
+/* Underline */
+.section-title h2::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(135deg, var(--primary-dark), var(--secondary-dark) );
+  position: absolute;
+  top: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+
+.section-title p { 
+  color: var(--text-secondary);
+  margin-bottom: 35px;
+  font-size: 15px;
+  margin-top: 20px;
+ }
 
 .features-grid {
   display: grid;

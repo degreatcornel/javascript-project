@@ -23,20 +23,9 @@
 --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
-html, body {
-  height: 100%;
-  margin: 0;
-}
-
 
 main {
   flex: 1; /* pushes footer to the bottom */
-}
-body{
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-
 }
 footer{
     font-style: var(--font-heading);

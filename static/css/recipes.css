@@ -29,14 +29,11 @@
    ========================= */
 * {
     font-family: var(--font-primary);
-    box-sizing: border-box;
 }
 
 body {
     background: var(--bg-tertiary);
     color: var(--text-primary);
-=    padding: 60px 20px;   
-
 }
 
 
@@ -120,7 +117,7 @@ select{
 /* =========================
    RECIPE CARDS
    ========================= */
-.recipe-card{
+.recipe-cards{
     cursor: pointer;
     width: 100%;
 }
@@ -141,7 +138,7 @@ select{
     width: 100%;
 }
 
-.recipe-card:hover .recipe-image {
+.recipe-cards:hover .recipe-image {
     transform: scale(1.08);
     filter: brightness(1.05);
 }
