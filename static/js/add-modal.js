@@ -3,19 +3,27 @@ document.addEventListener("DOMContentLoaded", () => {
   const cancelBtn = document.getElementById("cancelBtn");
   const recipeForm = document.getElementById("recipeForm");
   const toast = document.getElementById("toast");
+  const header = document.querySelector("header");
 
-  // Event delegation: clicks anywhere in the document
-  document.body.addEventListener("click", (e) => {
-    if (e.target.classList.contains("recipeButton")) {
-      recipeModal.classList.remove("hidden");
-    }
-  });
+// Event delegation: clicks anywhere in the document
+document.body.addEventListener("click", (e) => {
+  if (
+    e.target.classList.contains("recipeButton") || // "Add Your First Recipe"
+    e.target.id === "openModalBtn"                // header "+ Add Recipe"
+  ) {
+    e.preventDefault();        // prevent default link behavior
+    recipeModal.classList.remove("hidden");
+    header.style.display = "none"; // hide header when modal is open
+  }
+});
+
 
   // Cancel button closes modal
   cancelBtn.addEventListener("click", () => {
     if (confirm("Discard changes?")) {
       recipeModal.classList.add("hidden");
       recipeForm.reset();
+      header.style.display = ""; // show header when modal is closed
     }
   });
 
@@ -47,6 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
       recipeModal.classList.add("hidden");
       recipeForm.reset();
       toast.classList.remove("hidden");
+      header.style.display = ""; // show header when modal is closed
       setTimeout(() => toast.classList.add("hidden"), 3000);
 
       // Refresh recipes
