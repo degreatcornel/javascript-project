@@ -32,6 +32,10 @@ footer{
     bottom: 0;
     width: 100vw;
     scroll-behavior: smooth;
+    width: 100%;
+    overflow-x: hidden;          /* kill rogue horizontal scroll */
+
+
 }
 
 .newsletter-container{
@@ -66,26 +70,33 @@ footer{
     display: flex;
     gap: .5rem;
 }
-.logo-container{
-    max-width: 30% !important;
+
+.logo-container,
+.footer-logo-container{
+    max-width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start !important;
+    justify-content: center;
 }
 .logo{
     display: flex;
-    gap: 1rem;
+    gap: .5rem;
     align-items: center;
-    margin-bottom: 1.5rem;
+    justify-content: left;
+    margin-top: .5rem;
+    text-align: left;
+    padding: 0;
 }
-.logo i{
+.logo span{
     font-size: 1.5rem;
     font-weight: 600;
-    background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    
 }
+
 .logo h2{
-    font-size: 1.5rem;
-    font-weight: 600;
+    font-size: 1rem;
+    font-weight: 700;
     background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -187,8 +198,10 @@ font-size: .85rem;
     font-weight: 600;
 }
 
-.logo-container p{
-    color: var(--text-light)
+.footer-logo-container p{
+    color: var(--text-light);
+    margin: 0;                /* remove browser default */
+    line-height: 1.5;
 }
 .footer-lists{
     display: flex;
@@ -248,16 +261,127 @@ font-size: .85rem;
 }
 
 
-.merged-col{
-    display: flex;
-    margin:0;
-    padding: 0;
-    gap: .85rem;
-}
-.line {
-  width: 80%;
-  height:.1cap;
-  background:var(--text-light);
-  margin: 1.5rem 1rem 0.8rem;
+
+footer {
+    width: 100%;
+    overflow-x: hidden;         
 }
 
+
+.newsletter-container {
+    background: var(--dark-light);
+    padding: 2.5rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+.newsletter-content {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+.newsletter-main {
+    display: flex;
+    flex-direction: column;      
+    gap: .75rem;
+    margin-top: 1rem;
+}
+.newsletter-input-container {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+}
+.newsletter-btn {
+    align-self: center;
+}
+
+.footer-content {
+    background: var(--dark);
+    padding: 2.5rem 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.merged-col {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.footer-logo-container {
+    max-width: 100% !important;
+    text-align: center;
+    align-items: center !important;
+}
+.footer-lists {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+}
+.footer-col {
+    text-align: center;
+}
+.footer-col ul li {
+    margin-top: .6rem;
+}
+
+.footer-license {
+    width: 100%;
+    text-align: center;
+}
+.line {
+    width: 90%;
+    max-width: 800px;
+    height: 1px;
+    background: var(--text-light);
+    margin: 1.5rem auto .8rem;
+}
+.license {
+    color: var(--text-light);
+    font-size: .75rem;
+}
+
+
+@media (min-width: 480px) {
+    .newsletter-main {
+        flex-direction: row;
+        justify-content: center;
+    }
+    .newsletter-input-container {
+        max-width: 260px;
+    }
+}
+
+@media (min-width: 600px) {
+    .merged-col {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .footer-logo-container {
+        text-align: left;
+        align-items: flex-start !important;
+        max-width: 35% !important;
+    }
+    .footer-lists {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    .footer-col {
+        text-align: left;
+    }
+}
+
+.logo h2 {
+    font-size: 1.1rem;
+}
+.newsletter-content h2 {
+    font-size: 1.4rem;
+}
+.newsletter-content p,
+.footer-col a,
+.license {
+    font-size: .8rem;
+}
