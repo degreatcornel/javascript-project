@@ -243,15 +243,7 @@ font-size: .85rem;
     justify-content: center;
     
 }
-.footer-content{
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    align-items:center; 
-    background: var(--dark);
-    padding: 1.5rem;
-    font-size: .85rem;
-}
+
 .footer-col h6,
 .footer-col p,
 .footer-col li,
@@ -300,6 +292,8 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
+    justify-content: center;
 }
 .merged-col {
     width: 100%;
