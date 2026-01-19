@@ -282,6 +282,9 @@ footer {
     max-width: 320px;
     margin: 0 auto;
 }
+.newsletter-input-container input:focus{
+    background: none
+}
 .newsletter-btn {
     align-self: center;
 }
