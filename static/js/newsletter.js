@@ -14,7 +14,12 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         subscribeBtn.disabled = true;
         subscribeBtn.textContent = "Subscribing...";
-
+        const fetchNews = await fetch("http://localhost:3002/newsletter");
+        const news = await fetchNews.json();
+    
+        const newsId = news.length > 0 
+        ? Math.max(...news.map(r => parseInt(r.id) || 0)) + 1 
+        : 1;
         try {
             const response = await fetch("http://localhost:3002/newsletter", {
                 method: "POST",
@@ -22,8 +27,9 @@ document.addEventListener("DOMContentLoaded", () => {
                     "Content-Type": "application/json",
                 },
                 body: JSON.stringify({
-                     email: email, 
-                     subscribedAt: new Date().toISOString()
+                    id: String(newsId),
+                    email: email, 
+                    subscribedAt: new Date().toISOString()
                     }),
             });
             

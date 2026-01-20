@@ -167,8 +167,15 @@ function postComment() {
   form.addEventListener('submit', async (e) => {
     e.preventDefault(); 
     e.stopPropagation();              
+    const fetchComments = await fetch(`${BASE_URL}/comments`);
+    const comments = await fetchComments.json();
+    
+    const commentId = comments.length > 0 
+      ? Math.max(...comments.map(r => parseInt(r.id) || 0)) + 1 
+      : 1;
 
     const payload = {
+      id: String(commentId),
       recipeId: Number(recipeId),
       author: authorName.value.trim(),
       text: authorComment .value.trim(),

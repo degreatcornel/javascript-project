@@ -30,8 +30,15 @@ document.body.addEventListener("click", (e) => {
   // Submit form
   recipeForm.addEventListener("submit", async (e) => {
     e.preventDefault();
-
+    
+    const fetchRes = await fetch("http://localhost:3002/recipes");
+    const recipes = await fetchRes.json();
+    
+    const nextId = recipes.length > 0 
+      ? Math.max(...recipes.map(r => parseInt(r.id) || 0)) + 1 
+      : 1;
     const newRecipe = {
+      id: String(nextId),
       name: document.getElementById("name").value,
       category: document.getElementById("category").value,
       difficulty: document.getElementById("difficulty").value,
@@ -52,10 +59,11 @@ document.body.addEventListener("click", (e) => {
 
       if (!res.ok) throw new Error("Failed to add recipe");
 
+      
       recipeModal.classList.add("hidden");
       recipeForm.reset();
       toast.classList.remove("hidden");
-      header.style.display = ""; // show header when modal is closed
+      header.style.display = ""; 
       setTimeout(() => toast.classList.add("hidden"), 3000);
 
       // Refresh recipes
@@ -64,4 +72,5 @@ document.body.addEventListener("click", (e) => {
       console.error(err);
     }
   });
+
 });

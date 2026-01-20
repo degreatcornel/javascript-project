@@ -163,109 +163,18 @@
       "createdAt": "2024-12-06T16:45:00Z"
     },
     {
-      "id": "3778",
-      "recipeId": 2,
+      "id": "5",
+      "recipeId": 7,
       "author": "Enyinnia Clifford",
       "text": "I like this",
-      "createdAt": "2026-01-16T14:07:24.794Z"
+      "createdAt": "2026-01-20T06:48:57.052Z"
     },
     {
-      "id": "4d4d",
-      "recipeId": 2,
-      "author": "Enyinnia Clifford",
-      "text": "qqqdqddqqdq",
-      "createdAt": "2026-01-16T14:09:22.928Z"
-    },
-    {
-      "id": "c484",
-      "recipeId": 2,
-      "author": "Enyinnia Clifford",
-      "text": "Managerlebe whdelfejded",
-      "createdAt": "2026-01-16T14:11:30.608Z"
-    },
-    {
-      "id": "adc8",
+      "id": "6",
       "recipeId": 1,
       "author": "Enyinnia Clifford",
-      "text": "I want to eat alvacado",
-      "createdAt": "2026-01-16T23:17:02.640Z"
-    },
-    {
-      "id": "6f96",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Testing",
-      "createdAt": "2026-01-16T23:19:19.993Z"
-    },
-    {
-      "id": "78ba",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Testing 2",
-      "createdAt": "2026-01-16T23:52:12.750Z"
-    },
-    {
-      "id": "2e7f",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Test running last",
-      "createdAt": "2026-01-16T23:54:45.998Z"
-    },
-    {
-      "id": "3500",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "I want to test the list",
-      "createdAt": "2026-01-17T00:16:15.524Z"
-    },
-    {
-      "id": "f733",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "sxscscdcdcdc",
-      "createdAt": "2026-01-17T00:20:01.925Z"
-    },
-    {
-      "id": "ed63",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "3deflefefelfehf efeflefbef",
-      "createdAt": "2026-01-17T00:31:39.620Z"
-    },
-    {
-      "id": "25d0",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Testing the last time",
-      "createdAt": "2026-01-17T00:32:20.917Z"
-    },
-    {
-      "id": "4218",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Trying to debug",
-      "createdAt": "2026-01-17T00:40:15.754Z"
-    },
-    {
-      "id": "b591",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "Trying it a bit more",
-      "createdAt": "2026-01-17T00:47:53.394Z"
-    },
-    {
-      "id": "52c4",
-      "recipeId": 1,
-      "author": "Enyinnia Clifford",
-      "text": "My man",
-      "createdAt": "2026-01-17T00:57:54.714Z"
-    },
-    {
-      "id": "bef4",
-      "recipeId": 9,
-      "author": "Enyinnia Clifford",
-      "text": "I like this and will taste it one day",
-      "createdAt": "2026-01-18T09:55:07.676Z"
+      "text": "I also like this",
+      "createdAt": "2026-01-20T06:58:54.824Z"
     }
   ],
   "newsletter": [
@@ -280,24 +189,9 @@
       "subscribedAt": "2024-12-23T10:30:00Z"
     },
     {
-      "id": "2f8c",
-      "email": "dev.enyinniatochi@gmail.com",
-      "subscribedAt": "2026-01-09T17:20:15.838Z"
-    },
-    {
-      "id": "ed51",
+      "id": "3",
       "email": "enyinniatochi@gmail.com",
-      "subscribedAt": "2026-01-10T05:57:34.346Z"
-    },
-    {
-      "id": "224c",
-      "email": "h",
-      "subscribedAt": "2026-01-10T06:24:54.184Z"
-    },
-    {
-      "id": "23e5",
-      "email": "datsmiles@gmail.com",
-      "subscribedAt": "2026-01-13T20:32:48.394Z"
+      "subscribedAt": "2026-01-20T06:49:26.964Z"
     }
   ]
 }
